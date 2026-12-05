@@ -1,6 +1,20 @@
 [
  {
   "source": "Don't Worry About the Vase",
+  "title": "AI Makes Breakthroughs in Cryptography",
+  "url": "https://thezvi.wordpress.com/2026/12/05/ai-makes-breakthroughs-in-cryptography/",
+  "date": "2026-12-05",
+  "summary": ""
+ },
+ {
+  "source": "AI Safety Papers",
+  "title": "reward optimization favors undetected violations and motivated reasoning, uncovering hidden behaviors via limited-parameter fine-tuning, ...",
+  "url": "https://onexerxes.substack.com/p/reward-optimization-favors-undetected",
+  "date": "2026-12-05",
+  "summary": "Also: evidence and trends in monitorability, latent reasoning without a trace, how RL selects for model cognition, interrogation protocols for AI control, handoff at…"
+ },
+ {
+  "source": "Don't Worry About the Vase",
   "title": "Being Against Handoverism",
   "url": "https://thezvi.wordpress.com/2026/12/04/being-against-handoverism/",
   "date": "2026-12-04",
@@ -91,6 +105,13 @@
   "summary": ""
  },
  {
+  "source": "AI Safety Papers",
+  "title": "can models perform covert sabotage in the self-improvement process, auditors struggle to catch sabotage in e2e transcripts of safety research, ...",
+  "url": "https://onexerxes.substack.com/p/can-models-perform-covert-sabotage",
+  "date": "2026-11-21",
+  "summary": "Also: controllable CoT can reveal less even without evasion training, training models for introspective oversight, can you make models believe false facts in the prompt,…"
+ },
+ {
   "source": "Don't Worry About the Vase",
   "title": "AI #195: Opening Bell",
   "url": "https://thezvi.wordpress.com/2026/11/19/ai-195-opening-bell/",
@@ -159,13 +180,6 @@
   "url": "https://newsletter.safe.ai/p/aisn-85-us-midterms-favor-candidates",
   "date": "2026-11-10",
   "summary": "Also, AI safety advocates clash over strategy."
- },
- {
-  "source": "Don't Worry About the Vase",
-  "title": "Nvidia CEO Jensen Huang Had an Affair With a Chinese Spy",
-  "url": "https://thezvi.wordpress.com/2026/11/10/nvidia-ceo-jensen-huang-had-an-affair-with-a-chinese-spy/",
-  "date": "2026-11-10",
-  "summary": ""
  },
  {
   "source": "Hyperdimensional",
@@ -453,20 +467,6 @@
   "url": "https://www.hyperdimensional.co/p/leviathan-waking",
   "date": "2026-06-16",
   "summary": ""
- },
- {
-  "source": "AI Safety Papers",
-  "title": "policy on the AI exponential, misaligned AI as a new insider risk, ...",
-  "url": "https://onexerxes.substack.com/p/policy-on-the-ai-exponential-misaligned",
-  "date": "2026-06-12",
-  "summary": "Also: sycophancy toward researchers drives performative misalignment, emergent misalignment can be induced by sycophancy and reversed via alignment gating"
- },
- {
-  "source": "AI Safety Papers",
-  "title": "evaluating spontaneous strategic deception via plan-action divergence, hacking-aware reward head vector editing for robust reward models, ...",
-  "url": "https://onexerxes.substack.com/p/evaluating-spontaneous-strategic",
-  "date": "2026-06-07",
-  "summary": "Also: RL recruits a functional welfare axis, economics of extinction, AI deterrence by betrayal, autoregressive consistency hurts alignment, analyzing reward hacking in…"
  },
  {
   "source": "AI Safety Newsletter",
