@@ -1,6 +1,20 @@
 [
  {
   "source": "Don't Worry About the Vase",
+  "title": "Alignment: Fake It Until You Make It",
+  "url": "https://thezvi.wordpress.com/2026/12/12/alignment-fake-it-until-you-make-it/",
+  "date": "2026-12-12",
+  "summary": ""
+ },
+ {
+  "source": "AI Safety Papers",
+  "title": "sabotage by omission, pretraining data can play a large role in misalignment, ...",
+  "url": "https://onexerxes.substack.com/p/sabotage-by-omission-pretraining",
+  "date": "2026-12-12",
+  "summary": "Also: benchmarking loss of control in autonomous execution, evaluating the effect of agent harnesses on safety"
+ },
+ {
+  "source": "Don't Worry About the Vase",
   "title": "Pivots, Warnings and Revealed Preferences",
   "url": "https://thezvi.wordpress.com/2026/12/11/pivots-warnings-and-revealed-preferences/",
   "date": "2026-12-11",
@@ -159,13 +173,6 @@
   "url": "https://onexerxes.substack.com/p/can-models-perform-covert-sabotage",
   "date": "2026-11-21",
   "summary": "Also: controllable CoT can reveal less even without evasion training, training models for introspective oversight, can you make models believe false facts in the prompt,…"
- },
- {
-  "source": "Don't Worry About the Vase",
-  "title": "AI #195: Opening Bell",
-  "url": "https://thezvi.wordpress.com/2026/11/19/ai-195-opening-bell/",
-  "date": "2026-11-19",
-  "summary": ""
  },
  {
   "source": "Hyperdimensional",
@@ -446,13 +453,6 @@
   "url": "https://www.hyperdimensional.co/p/what-should-be-done",
   "date": "2026-06-26",
   "summary": ""
- },
- {
-  "source": "AI Safety Papers",
-  "title": "AI control roadmap, models behave worse when eval aware, pretraining alignment with safety reflection, ...",
-  "url": "https://onexerxes.substack.com/p/ai-control-roadmap-models-behave",
-  "date": "2026-06-20",
-  "summary": "Also: models can game RL by preventing behavioral generalization, black box jailbreak defense via structural verification and semantic auditing"
  },
  {
   "source": "Hyperdimensional",
