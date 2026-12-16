@@ -1,5 +1,19 @@
 [
  {
+  "source": "AI Safety Newsletter",
+  "title": "AISN #88: CAIS 2026 Year in Review",
+  "url": "https://newsletter.safe.ai/p/aisn-88-cais-2026-year-in-review",
+  "date": "2026-12-16",
+  "summary": ""
+ },
+ {
+  "source": "Don't Worry About the Vase",
+  "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+  "url": "https://thezvi.wordpress.com/2026/12/16/dario-amodei-downplays-misalignment-and-existential-ai-risks/",
+  "date": "2026-12-16",
+  "summary": ""
+ },
+ {
   "source": "Don't Worry About the Vase",
   "title": "Almost Everybody Likes Astra 6.3",
   "url": "https://thezvi.wordpress.com/2026/12/15/almost-everybody-likes-astra-6-3/",
@@ -158,13 +172,6 @@
   "title": "Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb",
   "url": "https://thezvi.wordpress.com/2026/11/27/astra-6-2s-brain-gets-smart-but-its-head-gets-dumb/",
   "date": "2026-11-27",
-  "summary": ""
- },
- {
-  "source": "Don't Worry About the Vase",
-  "title": "AI #196: The Return",
-  "url": "https://thezvi.wordpress.com/2026/11/26/ai-196-the-return/",
-  "date": "2026-11-26",
   "summary": ""
  },
  {
@@ -614,13 +621,6 @@
   "url": "https://www.hyperdimensional.co/p/on-recursive-self-improvement-part",
   "date": "2026-02-05",
   "summary": ""
- },
- {
-  "source": "AI Safety Newsletter",
-  "title": "AI Safety Newsletter #68: Moltbook Exposes Risky AI Behavior",
-  "url": "https://newsletter.safe.ai/p/ai-safety-newsletter-68-moltbook",
-  "date": "2026-02-02",
-  "summary": "Plus: The Pentagon Accelerates AI and GPT-5.2 solves open mathematics problems."
  },
  {
   "source": "The Power Law",
