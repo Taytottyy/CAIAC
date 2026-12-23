@@ -1,6 +1,13 @@
 [
  {
   "source": "Don't Worry About the Vase",
+  "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+  "url": "https://thezvi.wordpress.com/2026/12/22/claude-opus-5-6-and-sonnet-5-6-the-system-card/",
+  "date": "2026-12-22",
+  "summary": ""
+ },
+ {
+  "source": "Don't Worry About the Vase",
   "title": "Write Wedding",
   "url": "https://thezvi.wordpress.com/2026/12/21/write-wedding/",
   "date": "2026-12-21",
@@ -19,6 +26,13 @@
   "url": "https://thezvi.wordpress.com/2026/12/19/trying-to-avoid-rsi-and-misalignment/",
   "date": "2026-12-19",
   "summary": ""
+ },
+ {
+  "source": "AI Safety Papers",
+  "title": "reinforcing long-term AI R&D decision-making can make models covertly resist correction, CoT and white-box monitors can miss biases learned via RL,",
+  "url": "https://onexerxes.substack.com/p/reinforcing-long-term-ai-r-and-d",
+  "date": "2026-12-19",
+  "summary": "Also: automating auditing games of sandbagging, mitigating covert malicious fine-tuning attacks, measuring AI abilities to conceal off task actions, models can inspect…"
  },
  {
   "source": "Don't Worry About the Vase",
@@ -165,13 +179,6 @@
   "title": "AI #197: Beware the Handover",
   "url": "https://thezvi.wordpress.com/2026/12/03/ai-197-beware-the-handover/",
   "date": "2026-12-03",
-  "summary": ""
- },
- {
-  "source": "Don't Worry About the Vase",
-  "title": "On Dario’s Second Pacing the Frontier Essay",
-  "url": "https://thezvi.wordpress.com/2026/12/02/on-darios-second-pacing-the-frontier-essay/",
-  "date": "2026-12-02",
   "summary": ""
  },
  {
@@ -453,13 +460,6 @@
   "url": "https://blog.peterwildeford.com/p/the-alignment-problem-of-1776",
   "date": "2026-07-04",
   "summary": "What the Founders knew about unaccountable power, and what it means for superintelligence"
- },
- {
-  "source": "AI Safety Papers",
-  "title": "AI 2027's eerily accurate predictions, RL towards broadly beneficial models, AI out-persuades expert humans",
-  "url": "https://onexerxes.substack.com/p/ai-2027s-eerily-accurate-predictions",
-  "date": "2026-06-28",
-  "summary": "AI 2027 Tracker"
  },
  {
   "source": "Hyperdimensional",
