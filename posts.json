@@ -1,6 +1,20 @@
 [
  {
   "source": "Don't Worry About the Vase",
+  "title": "AI #200: Inside the OODA Loop",
+  "url": "https://thezvi.wordpress.com/2026/12/24/ai-200-inside-the-ooda-loop/",
+  "date": "2026-12-24",
+  "summary": ""
+ },
+ {
+  "source": "Don't Worry About the Vase",
+  "title": "How Not To Torture Minds",
+  "url": "https://thezvi.wordpress.com/2026/12/23/how-not-to-torture-minds/",
+  "date": "2026-12-23",
+  "summary": ""
+ },
+ {
+  "source": "Don't Worry About the Vase",
   "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
   "url": "https://thezvi.wordpress.com/2026/12/22/claude-opus-5-6-and-sonnet-5-6-the-system-card/",
   "date": "2026-12-22",
@@ -166,20 +180,6 @@
   "url": "https://onexerxes.substack.com/p/reward-optimization-favors-undetected",
   "date": "2026-12-05",
   "summary": "Also: evidence and trends in monitorability, latent reasoning without a trace, how RL selects for model cognition, interrogation protocols for AI control, handoff at…"
- },
- {
-  "source": "Don't Worry About the Vase",
-  "title": "Being Against Handoverism",
-  "url": "https://thezvi.wordpress.com/2026/12/04/being-against-handoverism/",
-  "date": "2026-12-04",
-  "summary": ""
- },
- {
-  "source": "Don't Worry About the Vase",
-  "title": "AI #197: Beware the Handover",
-  "url": "https://thezvi.wordpress.com/2026/12/03/ai-197-beware-the-handover/",
-  "date": "2026-12-03",
-  "summary": ""
  },
  {
   "source": "AI Safety Newsletter",
