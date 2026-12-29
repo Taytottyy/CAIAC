@@ -1,5 +1,19 @@
 [
  {
+  "source": "AI Safety Newsletter",
+  "title": "AISN #89: How AI Changed in 2026",
+  "url": "https://newsletter.safe.ai/p/aisn-89-how-ai-changed-in-2026",
+  "date": "2026-12-29",
+  "summary": "This year, industries felt the first major real-world impacts of AI, frictions emerged between AI companies and the government, and AI became a mainstream public concern."
+ },
+ {
+  "source": "Don't Worry About the Vase",
+  "title": "Monthly Roundup #49: December 2026",
+  "url": "https://thezvi.wordpress.com/2026/12/29/monthly-roundup-49-december-2026/",
+  "date": "2026-12-29",
+  "summary": ""
+ },
+ {
   "source": "Don't Worry About the Vase",
   "title": "Claude Opus 5.6 Is Capable But Troubled",
   "url": "https://thezvi.wordpress.com/2026/12/28/claude-opus-5-6-is-capable-but-troubled/",
@@ -158,13 +172,6 @@
   "title": "AI #198: Introduction to Cryptography",
   "url": "https://thezvi.wordpress.com/2026/12/10/ai-198-introduction-to-cryptography/",
   "date": "2026-12-10",
-  "summary": ""
- },
- {
-  "source": "Don't Worry About the Vase",
-  "title": "Exploring Perplexity and How to Pace the Frontier",
-  "url": "https://thezvi.wordpress.com/2026/12/09/exploring-perplexity-and-how-to-pace-the-frontier/",
-  "date": "2026-12-09",
   "summary": ""
  },
  {
@@ -586,13 +593,6 @@
   "url": "https://blog.peterwildeford.com/p/china-is-reverse-engineering-americas",
   "date": "2026-03-16",
   "summary": "How AI distillation attacks risk extracting US frontier AI at scale"
- },
- {
-  "source": "AI Safety Newsletter",
-  "title": "AI Safety Newsletter #69: Department of War, Anthropic, and National Security",
-  "url": "https://newsletter.safe.ai/p/ai-safety-newsletter-69-department",
-  "date": "2026-03-13",
-  "summary": "Also, Anthropic Removes a Core Safety Commitment"
  },
  {
   "source": "Hyperdimensional",
